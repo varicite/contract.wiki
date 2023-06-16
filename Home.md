@@ -1,3 +1,11 @@
+June 16
+`Node.js v18.16.0`
+`>node mintFobsAB.js `
+`ContractID : 0.0.14705778, `
+	`tokenId: 0.0.14705786, serial:  1, 2`
+`>`
+
+
 
 `node mintVariciteLogos.js `
 `ContractID : 0.0.14177125 : tokenId: 0.0.14177126 : serial:  1  serial: 2, 3`
