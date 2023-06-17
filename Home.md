@@ -1,3 +1,10 @@
+`June 17`
+`>node mintFobsAB.js `
+`ContractID : 0.0.14818770, `
+	`tokenId: 0.0.14818771, serial:  1, 2`
+
+
+
 June 16
 `Node.js v18.16.0`
 `>node mintFobsAB.js `
