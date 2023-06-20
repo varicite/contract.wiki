@@ -1,3 +1,8 @@
+June 19
++         https://hashscan.io/testnet/account/0x84e20e34948d0ac96301118c6e815e7f9a0e5b55?ph=1&pt=1&p2=1
++    https://hashscan.io/testnet/contract/0.0.14839260
+
+
 `June 17`
 `>node mintFobsAB.js `
 `ContractID : 0.0.14818770, `
